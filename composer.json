@@ -1,0 +1,46 @@
+{
+    "name": "zeevx/php-brimble-sandbox",
+    "description": "Framework-agnostic PHP SDK for the Brimble Sandbox API.",
+    "keywords": ["brimble", "sandbox", "sdk", "api"],
+    "homepage": "https://github.com/zeevx/php-brimble-sandbox",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Zeevx",
+            "email": "adamsohiani@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-json": "*",
+        "guzzlehttp/guzzle": "^7.8"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.18",
+        "pestphp/pest": "^3.5",
+        "phpstan/phpstan": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Zeevx\\BrimbleSandbox\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Zeevx\\BrimbleSandbox\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "pest",
+        "lint": "pint",
+        "analyse": "phpstan analyse"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
