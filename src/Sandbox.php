@@ -16,7 +16,7 @@ use Zeevx\BrimbleSandbox\Resources\SandboxHandle;
 
 final class Sandbox
 {
-    public const string VERSION = '0.1.0';
+    public const VERSION = '0.1.0';
 
     private readonly Transport $transport;
 

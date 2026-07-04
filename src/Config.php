@@ -8,9 +8,9 @@ use Zeevx\BrimbleSandbox\Exceptions\ConfigurationException;
 
 final readonly class Config
 {
-    public const string DEFAULT_BASE_URL = 'https://sandbox.brimble.io';
+    public const DEFAULT_BASE_URL = 'https://sandbox.brimble.io';
 
-    public const string ENV_KEY = 'BRIMBLE_SANDBOX_KEY';
+    public const ENV_KEY = 'BRIMBLE_SANDBOX_KEY';
 
     public string $apiKey;
 
