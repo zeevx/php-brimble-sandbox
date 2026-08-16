@@ -1,7 +1,12 @@
 {
     "name": "zeevx/php-brimble-sandbox",
     "description": "Framework-agnostic PHP SDK for the Brimble Sandbox API.",
-    "keywords": ["brimble", "sandbox", "sdk", "api"],
+    "keywords": [
+        "brimble",
+        "sandbox",
+        "sdk",
+        "api"
+    ],
     "homepage": "https://github.com/zeevx/php-brimble-sandbox",
     "license": "MIT",
     "authors": [
@@ -12,7 +17,6 @@
     ],
     "require": {
         "php": "^8.2",
-        "ext-json": "*",
         "guzzlehttp/guzzle": "^7.8"
     },
     "require-dev": {
